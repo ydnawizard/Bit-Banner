@@ -1,0 +1,1688 @@
+Command: /home/andy/.espressif/python_env/idf6.2_py3.14_env/bin/python /home/andy/proj/bare_metal/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/andy/proj/bare_metal/esp-idf/proj/clock/build/clock.elf /home/andy/proj/bare_metal/esp-idf/proj/clock/build/bootloader/bootloader.elf -m '/home/andy/.espressif/python_env/idf6.2_py3.14_env/bin/python' '/home/andy/proj/bare_metal/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6156
+ho 0 tail 12 room 4
+load:0x40078000,len:15712
+load:0x40080400,len:3860
+entry 0x40080614
+[0;32mI (29) boot: ESP-IDF v6.1-dev-7651-gc712a0dde38-dirt 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Oct 12 2026 17:03:39[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (36) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (43) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (59) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (65) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (72) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=20134h (131380) map[0m
+[0;32mI (128) esp_image: segment 1: paddr=0003015c vaddr=3ffbdb60 size=05038h ( 20536) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=0003519c vaddr=40080000 size=0ae7ch ( 44668) load[0m
+[0;32mI (156) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=6bc00h (441344) map[0m
+[0;32mI (320) esp_image: segment 4: paddr=000abc28 vaddr=4008ae7c size=0a96ch ( 43372) load[0m
+[0;32mI (339) esp_image: segment 5: paddr=000b659c vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (350) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (356) cpu_start: Multicore app[0m
+[0;32mI (364) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (365) cpu_start: Pro cpu start user code[0m
+[0;32mI (365) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (366) app_init: Application information:[0m
+[0;32mI (370) app_init: Project name:     clock[0m
+[0;32mI (374) app_init: App version:      v6.1-dev-7651-gc712a0dde38-dirt[0m
+[0;32mI (380) app_init: Compile time:     Oct 12 2026 14:35:13[0m
+[0;32mI (385) app_init: ELF file SHA256:  a97990059...[0m
+[0;32mI (389) app_init: ESP-IDF:          v6.1-dev-7651-gc712a0dde38-dirt[0m
+[0;32mI (395) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (399) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (403) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (407) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (413) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (418) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (424) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (429) heap_init: At 3FFC6F20 len 000190E0 (100 KiB): DRAM[0m
+[0;32mI (434) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (439) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (445) heap_init: At 400957E8 len 0000A818 (42 KiB): IRAM[0m
+[0;32mI (452) spi_flash: detected chip: generic[0m
+[0;32mI (454) spi_flash: flash io: dio[0m
+[0;33mW (457) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (470) coexist: coex firmware version: 99f7a27[0m
+[0;32mI (474) main_task: Started on CPU0[0m
+[0;32mI (474) main_task: Calling app_main()[0m
+[0;32mI (484) BTDM_INIT: BT controller compile version [c2a4e12][0m
+[0;32mI (484) BTDM_INIT: Using main XTAL as clock source[0m
+[0;32mI (484) BTDM_INIT: Bluetooth MAC: 8c:94:df:b4:d9:32[0m
+[0;32mI (494) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (904) GAP: Advertising started successfully![0m
+[1;31mE (5874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (5874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (5874) task_wdt: Tasks currently running:[0m
+[1;31mE (5874) task_wdt: CPU 0: main[0m
+[1;31mE (5874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (5874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (10874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (10874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (10874) task_wdt: Tasks currently running:[0m
+[1;31mE (10874) task_wdt: CPU 0: main[0m
+[1;31mE (10874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (10874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC308:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (15874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (15874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (15874) task_wdt: Tasks currently running:[0m
+[1;31mE (15874) task_wdt: CPU 0: main[0m
+[1;31mE (15874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (15874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (20874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (20874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (20874) task_wdt: Tasks currently running:[0m
+[1;31mE (20874) task_wdt: CPU 0: main[0m
+[1;31mE (20874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (20874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFBF:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (25874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (25874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (25874) task_wdt: Tasks currently running:[0m
+[1;31mE (25874) task_wdt: CPU 0: main[0m
+[1;31mE (25874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (25874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFB7:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (30874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (30874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (30874) task_wdt: Tasks currently running:[0m
+[1;31mE (30874) task_wdt: CPU 0: main[0m
+[1;31mE (30874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (30874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFB1:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (35874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (35874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (35874) task_wdt: Tasks currently running:[0m
+[1;31mE (35874) task_wdt: CPU 0: main[0m
+[1;31mE (35874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (35874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC298:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (40874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (40874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (40874) task_wdt: Tasks currently running:[0m
+[1;31mE (40874) task_wdt: CPU 0: main[0m
+[1;31mE (40874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (40874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E5C6:0x3FFBBA60 0x400DBF49:0x3FFBBA90 0x400DBF61:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (45874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (45874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (45874) task_wdt: Tasks currently running:[0m
+[1;31mE (45874) task_wdt: CPU 0: main[0m
+[1;31mE (45874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (45874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E54F:0x3FFBBA60 0x400DBF29:0x3FFBBA90 0x400DBF70:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (50874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (50874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (50874) task_wdt: Tasks currently running:[0m
+[1;31mE (50874) task_wdt: CPU 0: btController[0m
+[1;31mE (50874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (50874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4000BFED:0x3FFC8130 0x4008FD76:0x3FFC8140 0x4013875A:0x3FFC8160 0x400DC811:0x3FFC81A0 0x4012620A:0x3FFC81C0 0x40138062:0x3FFC81F0
+
+[1;31mE (55874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (55874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (55874) task_wdt: Tasks currently running:[0m
+[1;31mE (55874) task_wdt: CPU 0: main[0m
+[1;31mE (55874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (55874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E551:0x3FFBBA60 0x400DBF29:0x3FFBBA90 0x400DBF70:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (60874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (60874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (60874) task_wdt: Tasks currently running:[0m
+[1;31mE (60874) task_wdt: CPU 0: main[0m
+[1;31mE (60874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (60874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC302:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (65874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (65874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (65874) task_wdt: Tasks currently running:[0m
+[1;31mE (65874) task_wdt: CPU 0: main[0m
+[1;31mE (65874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (65874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E59D:0x3FFBBA60 0x400DBF29:0x3FFBBA90 0x400DBF70:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (70874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (70874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (70874) task_wdt: Tasks currently running:[0m
+[1;31mE (70874) task_wdt: CPU 0: main[0m
+[1;31mE (70874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (70874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F9:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (75874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (75874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (75874) task_wdt: Tasks currently running:[0m
+[1;31mE (75874) task_wdt: CPU 0: main[0m
+[1;31mE (75874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (75874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (80874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (80874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (80874) task_wdt: Tasks currently running:[0m
+[1;31mE (80874) task_wdt: CPU 0: main[0m
+[1;31mE (80874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (80874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E5A2:0x3FFBBA60 0x400DBF39:0x3FFBBA90 0x400DBF98:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (85874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (85874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (85874) task_wdt: Tasks currently running:[0m
+[1;31mE (85874) task_wdt: CPU 0: main[0m
+[1;31mE (85874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (85874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (90874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (90874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (90874) task_wdt: Tasks currently running:[0m
+[1;31mE (90874) task_wdt: CPU 0: main[0m
+[1;31mE (90874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (90874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC291:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (95874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (95874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (95874) task_wdt: Tasks currently running:[0m
+[1;31mE (95874) task_wdt: CPU 0: main[0m
+[1;31mE (95874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (95874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF92:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (100874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (100874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (100874) task_wdt: Tasks currently running:[0m
+[1;31mE (100874) task_wdt: CPU 0: main[0m
+[1;31mE (100874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (100874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFBA:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (105874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (105874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (105874) task_wdt: Tasks currently running:[0m
+[1;31mE (105874) task_wdt: CPU 0: main[0m
+[1;31mE (105874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (105874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC302:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (110874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (110874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (110874) task_wdt: Tasks currently running:[0m
+[1;31mE (110874) task_wdt: CPU 0: main[0m
+[1;31mE (110874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (110874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC291:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (115874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (115874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (115874) task_wdt: Tasks currently running:[0m
+[1;31mE (115874) task_wdt: CPU 0: main[0m
+[1;31mE (115874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (115874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2A3:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (120874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (120874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (120874) task_wdt: Tasks currently running:[0m
+[1;31mE (120874) task_wdt: CPU 0: main[0m
+[1;31mE (120874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (120874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (125874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (125874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (125874) task_wdt: Tasks currently running:[0m
+[1;31mE (125874) task_wdt: CPU 0: btController[0m
+[1;31mE (125874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (125874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4000BFED:0x3FFC8130 0x4008FD76:0x3FFC8140 0x4013875A:0x3FFC8160 0x400DC811:0x3FFC81A0 0x4012620A:0x3FFC81C0 0x40138062:0x3FFC81F0
+
+[0;33mW (129854) BT_GATT: gatt_ind_ack_timeout send ack now[0m
+[1;31mE (130874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (130874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (130874) task_wdt: Tasks currently running:[0m
+[1;31mE (130874) task_wdt: CPU 0: main[0m
+[1;31mE (130874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (130874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (135874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (135874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (135874) task_wdt: Tasks currently running:[0m
+[1;31mE (135874) task_wdt: CPU 0: main[0m
+[1;31mE (135874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (135874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (140874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (140874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (140874) task_wdt: Tasks currently running:[0m
+[1;31mE (140874) task_wdt: CPU 0: btController[0m
+[1;31mE (140874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (140874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4000BFED:0x3FFC8110 0x4008FD76:0x3FFC8120 0x400837EB:0x3FFC8140 0x4013B4E5:0x3FFC8160 0x40115124:0x3FFC8180 0x400DC78C:0x3FFC81A0 0x4012664E:0x3FFC81C0 0x40138062:0x3FFC81F0
+
+[1;31mE (145874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (145874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (145874) task_wdt: Tasks currently running:[0m
+[1;31mE (145874) task_wdt: CPU 0: main[0m
+[1;31mE (145874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (145874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (150874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (150874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (150874) task_wdt: Tasks currently running:[0m
+[1;31mE (150874) task_wdt: CPU 0: main[0m
+[1;31mE (150874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (150874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F4:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (155874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (155874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (155874) task_wdt: Tasks currently running:[0m
+[1;31mE (155874) task_wdt: CPU 0: main[0m
+[1;31mE (155874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (155874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (160874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (160874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (160874) task_wdt: Tasks currently running:[0m
+[1;31mE (160874) task_wdt: CPU 0: main[0m
+[1;31mE (160874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (160874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (165874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (165874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (165874) task_wdt: Tasks currently running:[0m
+[1;31mE (165874) task_wdt: CPU 0: main[0m
+[1;31mE (165874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (165874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E53D:0x3FFBBA90 0x400DBF98:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (170874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (170874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (170874) task_wdt: Tasks currently running:[0m
+[1;31mE (170874) task_wdt: CPU 0: main[0m
+[1;31mE (170874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (170874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (175874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (175874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (175874) task_wdt: Tasks currently running:[0m
+[1;31mE (175874) task_wdt: CPU 0: main[0m
+[1;31mE (175874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (175874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2A0:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[0;33mW (176444) BT_GATT: gatt_ind_ack_timeout send ack now[0m
+[1;31mE (180874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (180874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (180874) task_wdt: Tasks currently running:[0m
+[1;31mE (180874) task_wdt: CPU 0: main[0m
+[1;31mE (180874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (180874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (185874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (185874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (185874) task_wdt: Tasks currently running:[0m
+[1;31mE (185874) task_wdt: CPU 0: main[0m
+[1;31mE (185874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (185874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF92:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (190874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (190874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (190874) task_wdt: Tasks currently running:[0m
+[1;31mE (190874) task_wdt: CPU 0: main[0m
+[1;31mE (190874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (190874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (195874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (195874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (195874) task_wdt: Tasks currently running:[0m
+[1;31mE (195874) task_wdt: CPU 0: main[0m
+[1;31mE (195874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (195874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF92:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (200874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (200874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (200874) task_wdt: Tasks currently running:[0m
+[1;31mE (200874) task_wdt: CPU 0: main[0m
+[1;31mE (200874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (200874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF8C:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (205874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (205874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (205874) task_wdt: Tasks currently running:[0m
+[1;31mE (205874) task_wdt: CPU 0: main[0m
+[1;31mE (205874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (205874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F4:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (210874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (210874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (210874) task_wdt: Tasks currently running:[0m
+[1;31mE (210874) task_wdt: CPU 0: main[0m
+[1;31mE (210874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (210874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E54A:0x3FFBBA60 0x400DBF39:0x3FFBBA90 0x400DBF98:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (215874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (215874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (215874) task_wdt: Tasks currently running:[0m
+[1;31mE (215874) task_wdt: CPU 0: main[0m
+[1;31mE (215874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (215874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (220874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (220874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (220874) task_wdt: Tasks currently running:[0m
+[1;31mE (220874) task_wdt: CPU 0: main[0m
+[1;31mE (220874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (220874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (225874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (225874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (225874) task_wdt: Tasks currently running:[0m
+[1;31mE (225874) task_wdt: CPU 0: main[0m
+[1;31mE (225874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (225874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F7:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (230874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (230874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (230874) task_wdt: Tasks currently running:[0m
+[1;31mE (230874) task_wdt: CPU 0: main[0m
+[1;31mE (230874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (230874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (235874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (235874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (235874) task_wdt: Tasks currently running:[0m
+[1;31mE (235874) task_wdt: CPU 0: main[0m
+[1;31mE (235874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (235874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFB4:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (240874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (240874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (240874) task_wdt: Tasks currently running:[0m
+[1;31mE (240874) task_wdt: CPU 0: main[0m
+[1;31mE (240874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (240874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF2D:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (245874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (245874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (245874) task_wdt: Tasks currently running:[0m
+[1;31mE (245874) task_wdt: CPU 0: main[0m
+[1;31mE (245874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (245874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC296:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (250874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (250874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (250874) task_wdt: Tasks currently running:[0m
+[1;31mE (250874) task_wdt: CPU 0: main[0m
+[1;31mE (250874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (250874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF1D:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (255874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (255874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (255874) task_wdt: Tasks currently running:[0m
+[1;31mE (255874) task_wdt: CPU 0: main[0m
+[1;31mE (255874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (255874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E5A6:0x3FFBBA60 0x400DBF39:0x3FFBBA90 0x400DBF98:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (260874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (260874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (260874) task_wdt: Tasks currently running:[0m
+[1;31mE (260874) task_wdt: CPU 0: main[0m
+[1;31mE (260874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (260874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E5CA:0x3FFBBA60 0x400DBF49:0x3FFBBA90 0x400DBF61:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (265874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (265874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (265874) task_wdt: Tasks currently running:[0m
+[1;31mE (265874) task_wdt: CPU 0: main[0m
+[1;31mE (265874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (265874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC296:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (270874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (270874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (270874) task_wdt: Tasks currently running:[0m
+[1;31mE (270874) task_wdt: CPU 0: main[0m
+[1;31mE (270874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (270874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F4:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (275874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (275874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (275874) task_wdt: Tasks currently running:[0m
+[1;31mE (275874) task_wdt: CPU 0: main[0m
+[1;31mE (275874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (275874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E55D:0x3FFBBA60 0x400DBF39:0x3FFBBA90 0x400DBF98:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (280874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (280874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (280874) task_wdt: Tasks currently running:[0m
+[1;31mE (280874) task_wdt: CPU 0: main[0m
+[1;31mE (280874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (280874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (285874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (285874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (285874) task_wdt: Tasks currently running:[0m
+[1;31mE (285874) task_wdt: CPU 0: main[0m
+[1;31mE (285874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (285874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F4:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (290874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (290874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (290874) task_wdt: Tasks currently running:[0m
+[1;31mE (290874) task_wdt: CPU 0: main[0m
+[1;31mE (290874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (290874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF5E:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (295874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (295874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (295874) task_wdt: Tasks currently running:[0m
+[1;31mE (295874) task_wdt: CPU 0: main[0m
+[1;31mE (295874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (295874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (300874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (300874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (300874) task_wdt: Tasks currently running:[0m
+[1;31mE (300874) task_wdt: CPU 0: main[0m
+[1;31mE (300874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (300874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (305874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (305874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (305874) task_wdt: Tasks currently running:[0m
+[1;31mE (305874) task_wdt: CPU 0: main[0m
+[1;31mE (305874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (305874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF8F:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (310874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (310874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (310874) task_wdt: Tasks currently running:[0m
+[1;31mE (310874) task_wdt: CPU 0: main[0m
+[1;31mE (310874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (310874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2A0:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (315874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (315874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (315874) task_wdt: Tasks currently running:[0m
+[1;31mE (315874) task_wdt: CPU 0: main[0m
+[1;31mE (315874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (315874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC305:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (320874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (320874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (320874) task_wdt: Tasks currently running:[0m
+[1;31mE (320874) task_wdt: CPU 0: main[0m
+[1;31mE (320874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (320874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFB4:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (325874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (325874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (325874) task_wdt: Tasks currently running:[0m
+[1;31mE (325874) task_wdt: CPU 0: main[0m
+[1;31mE (325874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (325874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (330874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (330874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (330874) task_wdt: Tasks currently running:[0m
+[1;31mE (330874) task_wdt: CPU 0: main[0m
+[1;31mE (330874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (330874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFB4:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (335874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (335874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (335874) task_wdt: Tasks currently running:[0m
+[1;31mE (335874) task_wdt: CPU 0: main[0m
+[1;31mE (335874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (335874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (340874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (340874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (340874) task_wdt: Tasks currently running:[0m
+[1;31mE (340874) task_wdt: CPU 0: main[0m
+[1;31mE (340874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (340874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (345874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (345874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (345874) task_wdt: Tasks currently running:[0m
+[1;31mE (345874) task_wdt: CPU 0: main[0m
+[1;31mE (345874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (345874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (350874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (350874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (350874) task_wdt: Tasks currently running:[0m
+[1;31mE (350874) task_wdt: CPU 0: main[0m
+[1;31mE (350874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (350874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (355874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (355874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (355874) task_wdt: Tasks currently running:[0m
+[1;31mE (355874) task_wdt: CPU 0: main[0m
+[1;31mE (355874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (355874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (360874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (360874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (360874) task_wdt: Tasks currently running:[0m
+[1;31mE (360874) task_wdt: CPU 0: main[0m
+[1;31mE (360874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (360874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF8C:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (365874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (365874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (365874) task_wdt: Tasks currently running:[0m
+[1;31mE (365874) task_wdt: CPU 0: main[0m
+[1;31mE (365874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (365874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F7:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (370874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (370874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (370874) task_wdt: Tasks currently running:[0m
+[1;31mE (370874) task_wdt: CPU 0: main[0m
+[1;31mE (370874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (370874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC296:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (375874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (375874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (375874) task_wdt: Tasks currently running:[0m
+[1;31mE (375874) task_wdt: CPU 0: btController[0m
+[1;31mE (375874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (375874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4000BFED:0x3FFC8130 0x4008FD76:0x3FFC8140 0x4013875A:0x3FFC8160 0x400DC811:0x3FFC81A0 0x4012620A:0x3FFC81C0 0x40138062:0x3FFC81F0
+
+[1;31mE (380874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (380874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (380874) task_wdt: Tasks currently running:[0m
+[1;31mE (380874) task_wdt: CPU 0: main[0m
+[1;31mE (380874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (380874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F7:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (385874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (385874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (385874) task_wdt: Tasks currently running:[0m
+[1;31mE (385874) task_wdt: CPU 0: main[0m
+[1;31mE (385874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (385874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (390874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (390874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (390874) task_wdt: Tasks currently running:[0m
+[1;31mE (390874) task_wdt: CPU 0: main[0m
+[1;31mE (390874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (390874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2AE:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (395874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (395874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (395874) task_wdt: Tasks currently running:[0m
+[1;31mE (395874) task_wdt: CPU 0: main[0m
+[1;31mE (395874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (395874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E55D:0x3FFBBA60 0x400DBF19:0x3FFBBA90 0x400DBF67:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (400874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (400874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (400874) task_wdt: Tasks currently running:[0m
+[1;31mE (400874) task_wdt: CPU 0: main[0m
+[1;31mE (400874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (400874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (405874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (405874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (405874) task_wdt: Tasks currently running:[0m
+[1;31mE (405874) task_wdt: CPU 0: main[0m
+[1;31mE (405874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (405874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FF:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (410874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (410874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (410874) task_wdt: Tasks currently running:[0m
+[1;31mE (410874) task_wdt: CPU 0: main[0m
+[1;31mE (410874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (410874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (415874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (415874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (415874) task_wdt: Tasks currently running:[0m
+[1;31mE (415874) task_wdt: CPU 0: main[0m
+[1;31mE (415874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (415874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F0:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (420874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (420874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (420874) task_wdt: Tasks currently running:[0m
+[1;31mE (420874) task_wdt: CPU 0: main[0m
+[1;31mE (420874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (420874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (425874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (425874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (425874) task_wdt: Tasks currently running:[0m
+[1;31mE (425874) task_wdt: CPU 0: main[0m
+[1;31mE (425874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (425874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF84:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (430874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (430874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (430874) task_wdt: Tasks currently running:[0m
+[1;31mE (430874) task_wdt: CPU 0: main[0m
+[1;31mE (430874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (430874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF3D:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (435874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (435874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (435874) task_wdt: Tasks currently running:[0m
+[1;31mE (435874) task_wdt: CPU 0: main[0m
+[1;31mE (435874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (435874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (440874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (440874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (440874) task_wdt: Tasks currently running:[0m
+[1;31mE (440874) task_wdt: CPU 0: main[0m
+[1;31mE (440874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (440874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (445874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (445874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (445874) task_wdt: Tasks currently running:[0m
+[1;31mE (445874) task_wdt: CPU 0: main[0m
+[1;31mE (445874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (445874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2A0:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (450874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (450874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (450874) task_wdt: Tasks currently running:[0m
+[1;31mE (450874) task_wdt: CPU 0: main[0m
+[1;31mE (450874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (450874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF98:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (455874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (455874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (455874) task_wdt: Tasks currently running:[0m
+[1;31mE (455874) task_wdt: CPU 0: main[0m
+[1;31mE (455874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (455874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC308:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (460874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (460874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (460874) task_wdt: Tasks currently running:[0m
+[1;31mE (460874) task_wdt: CPU 0: main[0m
+[1;31mE (460874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (460874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (465874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (465874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (465874) task_wdt: Tasks currently running:[0m
+[1;31mE (465874) task_wdt: CPU 0: main[0m
+[1;31mE (465874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (465874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E53D:0x3FFBBA90 0x400DBF98:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (470874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (470874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (470874) task_wdt: Tasks currently running:[0m
+[1;31mE (470874) task_wdt: CPU 0: main[0m
+[1;31mE (470874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (470874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF7E:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (475874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (475874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (475874) task_wdt: Tasks currently running:[0m
+[1;31mE (475874) task_wdt: CPU 0: main[0m
+[1;31mE (475874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (475874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC30A:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (480874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (480874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (480874) task_wdt: Tasks currently running:[0m
+[1;31mE (480874) task_wdt: CPU 0: main[0m
+[1;31mE (480874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (480874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (485874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (485874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (485874) task_wdt: Tasks currently running:[0m
+[1;31mE (485874) task_wdt: CPU 0: main[0m
+[1;31mE (485874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (485874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E56B:0x3FFBBA60 0x400DBF39:0x3FFBBA90 0x400DBF98:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (490874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (490874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (490874) task_wdt: Tasks currently running:[0m
+[1;31mE (490874) task_wdt: CPU 0: main[0m
+[1;31mE (490874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (490874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E554:0x3FFBBA60 0x400DBF39:0x3FFBBA90 0x400DBF98:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (495874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (495874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (495874) task_wdt: Tasks currently running:[0m
+[1;31mE (495874) task_wdt: CPU 0: main[0m
+[1;31mE (495874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (495874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (500874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (500874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (500874) task_wdt: Tasks currently running:[0m
+[1;31mE (500874) task_wdt: CPU 0: main[0m
+[1;31mE (500874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (500874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC296:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (505874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (505874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (505874) task_wdt: Tasks currently running:[0m
+[1;31mE (505874) task_wdt: CPU 0: main[0m
+[1;31mE (505874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (505874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFB4:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[0;33mW (510634) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x13 dev_find 1[0m
+[0;33mW (510634) BT_BTM: Deleting unpaired device 7E:FE:3B:A0:28:3D[0m
+[0;32mI (510654) GAP: Advertising started successfully![0m
+[1;31mE (510874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (510874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (510874) task_wdt: Tasks currently running:[0m
+[1;31mE (510874) task_wdt: CPU 0: main[0m
+[1;31mE (510874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (510874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC302:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (515874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (515874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (515874) task_wdt: Tasks currently running:[0m
+[1;31mE (515874) task_wdt: CPU 0: main[0m
+[1;31mE (515874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (515874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (520874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (520874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (520874) task_wdt: Tasks currently running:[0m
+[1;31mE (520874) task_wdt: CPU 0: main[0m
+[1;31mE (520874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (520874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (525874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (525874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (525874) task_wdt: Tasks currently running:[0m
+[1;31mE (525874) task_wdt: CPU 0: btController[0m
+[1;31mE (525874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (525874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x40126185:0x3FFC81A0 0x401266C0:0x3FFC81C0 0x40138062:0x3FFC81F0
+
+[1;31mE (530874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (530874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (530874) task_wdt: Tasks currently running:[0m
+[1;31mE (530874) task_wdt: CPU 0: main[0m
+[1;31mE (530874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (530874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (535874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (535874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (535874) task_wdt: Tasks currently running:[0m
+[1;31mE (535874) task_wdt: CPU 0: main[0m
+[1;31mE (535874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (535874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF89:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (540874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (540874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (540874) task_wdt: Tasks currently running:[0m
+[1;31mE (540874) task_wdt: CPU 0: btController[0m
+[1;31mE (540874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (540874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4000BFED:0x3FFC8130 0x4008FD76:0x3FFC8140 0x400829AB:0x3FFC8160 0x401150ED:0x3FFC8180 0x400DC78C:0x3FFC81A0 0x4012664E:0x3FFC81C0 0x40138062:0x3FFC81F0
+
+[1;31mE (545874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (545874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (545874) task_wdt: Tasks currently running:[0m
+[1;31mE (545874) task_wdt: CPU 0: main[0m
+[1;31mE (545874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (545874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2AE:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (550874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (550874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (550874) task_wdt: Tasks currently running:[0m
+[1;31mE (550874) task_wdt: CPU 0: main[0m
+[1;31mE (550874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (550874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (555874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (555874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (555874) task_wdt: Tasks currently running:[0m
+[1;31mE (555874) task_wdt: CPU 0: btController[0m
+[1;31mE (555874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (555874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4000BFED:0x3FFC8110 0x4008FD76:0x3FFC8120 0x400837EB:0x3FFC8140 0x4013B4E5:0x3FFC8160 0x40115124:0x3FFC8180 0x400DC78C:0x3FFC81A0 0x4012664E:0x3FFC81C0 0x40138062:0x3FFC81F0
+
+[1;31mE (560874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (560874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (560874) task_wdt: Tasks currently running:[0m
+[1;31mE (560874) task_wdt: CPU 0: main[0m
+[1;31mE (560874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (560874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E5CA:0x3FFBBA60 0x400DBF49:0x3FFBBA90 0x400DBF61:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (565874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (565874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (565874) task_wdt: Tasks currently running:[0m
+[1;31mE (565874) task_wdt: CPU 0: main[0m
+[1;31mE (565874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (565874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (570874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (570874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (570874) task_wdt: Tasks currently running:[0m
+[1;31mE (570874) task_wdt: CPU 0: main[0m
+[1;31mE (570874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (570874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFBA:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (575874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (575874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (575874) task_wdt: Tasks currently running:[0m
+[1;31mE (575874) task_wdt: CPU 0: main[0m
+[1;31mE (575874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (575874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFAC:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (580874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (580874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (580874) task_wdt: Tasks currently running:[0m
+[1;31mE (580874) task_wdt: CPU 0: main[0m
+[1;31mE (580874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (580874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF7E:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (585874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (585874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (585874) task_wdt: Tasks currently running:[0m
+[1;31mE (585874) task_wdt: CPU 0: main[0m
+[1;31mE (585874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (585874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFB4:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (590874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (590874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (590874) task_wdt: Tasks currently running:[0m
+[1;31mE (590874) task_wdt: CPU 0: main[0m
+[1;31mE (590874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (590874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E568:0x3FFBBA60 0x400DBF49:0x3FFBBA90 0x400DBF61:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (595874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (595874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (595874) task_wdt: Tasks currently running:[0m
+[1;31mE (595874) task_wdt: CPU 0: main[0m
+[1;31mE (595874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (595874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC308:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (600874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (600874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (600874) task_wdt: Tasks currently running:[0m
+[1;31mE (600874) task_wdt: CPU 0: main[0m
+[1;31mE (600874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (600874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E540:0x3FFBBA60 0x400DBF39:0x3FFBBA90 0x400DBF98:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (605874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (605874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (605874) task_wdt: Tasks currently running:[0m
+[1;31mE (605874) task_wdt: CPU 0: main[0m
+[1;31mE (605874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (605874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF8F:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (610874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (610874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (610874) task_wdt: Tasks currently running:[0m
+[1;31mE (610874) task_wdt: CPU 0: main[0m
+[1;31mE (610874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (610874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFA9:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (615874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (615874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (615874) task_wdt: Tasks currently running:[0m
+[1;31mE (615874) task_wdt: CPU 0: main[0m
+[1;31mE (615874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (615874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC305:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (620874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (620874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (620874) task_wdt: Tasks currently running:[0m
+[1;31mE (620874) task_wdt: CPU 0: main[0m
+[1;31mE (620874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (620874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF23:0x3FFBBA90 0x400DBF70:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (625874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (625874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (625874) task_wdt: Tasks currently running:[0m
+[1;31mE (625874) task_wdt: CPU 0: main[0m
+[1;31mE (625874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (625874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2A0:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (630874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (630874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (630874) task_wdt: Tasks currently running:[0m
+[1;31mE (630874) task_wdt: CPU 0: main[0m
+[1;31mE (630874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (630874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF92:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (635874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (635874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (635874) task_wdt: Tasks currently running:[0m
+[1;31mE (635874) task_wdt: CPU 0: main[0m
+[1;31mE (635874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (635874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (640874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (640874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (640874) task_wdt: Tasks currently running:[0m
+[1;31mE (640874) task_wdt: CPU 0: main[0m
+[1;31mE (640874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (640874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2A0:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (645874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (645874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (645874) task_wdt: Tasks currently running:[0m
+[1;31mE (645874) task_wdt: CPU 0: main[0m
+[1;31mE (645874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (645874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF72:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC272:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (650874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (650874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (650874) task_wdt: Tasks currently running:[0m
+[1;31mE (650874) task_wdt: CPU 0: main[0m
+[1;31mE (650874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (650874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (655874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (655874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (655874) task_wdt: Tasks currently running:[0m
+[1;31mE (655874) task_wdt: CPU 0: main[0m
+[1;31mE (655874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (655874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[0;32mI (658664) GATT: Phone wrote 11 bytes to Char A: Oscillator![0m
+[1;31mE (660874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (660874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (660874) task_wdt: Tasks currently running:[0m
+[1;31mE (660874) task_wdt: CPU 0: main[0m
+[1;31mE (660874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (660874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF7E:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (665874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (665874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (665874) task_wdt: Tasks currently running:[0m
+[1;31mE (665874) task_wdt: CPU 0: main[0m
+[1;31mE (665874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (665874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (670874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (670874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (670874) task_wdt: Tasks currently running:[0m
+[1;31mE (670874) task_wdt: CPU 0: main[0m
+[1;31mE (670874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (670874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (675874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (675874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (675874) task_wdt: Tasks currently running:[0m
+[1;31mE (675874) task_wdt: CPU 0: main[0m
+[1;31mE (675874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (675874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC291:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (680874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (680874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (680874) task_wdt: Tasks currently running:[0m
+[1;31mE (680874) task_wdt: CPU 0: main[0m
+[1;31mE (680874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (680874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC296:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (685874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (685874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (685874) task_wdt: Tasks currently running:[0m
+[1;31mE (685874) task_wdt: CPU 0: main[0m
+[1;31mE (685874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (685874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFBA:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (690874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (690874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (690874) task_wdt: Tasks currently running:[0m
+[1;31mE (690874) task_wdt: CPU 0: main[0m
+[1;31mE (690874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (690874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E563:0x3FFBBA60 0x400DBF29:0x3FFBBA90 0x400DBF70:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (695874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (695874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (695874) task_wdt: Tasks currently running:[0m
+[1;31mE (695874) task_wdt: CPU 0: main[0m
+[1;31mE (695874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (695874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFB4:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (700874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (700874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (700874) task_wdt: Tasks currently running:[0m
+[1;31mE (700874) task_wdt: CPU 0: main[0m
+[1;31mE (700874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (700874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFB4:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (705874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (705874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (705874) task_wdt: Tasks currently running:[0m
+[1;31mE (705874) task_wdt: CPU 0: main[0m
+[1;31mE (705874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (705874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2A0:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (710874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (710874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (710874) task_wdt: Tasks currently running:[0m
+[1;31mE (710874) task_wdt: CPU 0: main[0m
+[1;31mE (710874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (710874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBFB7:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (715874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (715874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (715874) task_wdt: Tasks currently running:[0m
+[1;31mE (715874) task_wdt: CPU 0: main[0m
+[1;31mE (715874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (715874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (720874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (720874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (720874) task_wdt: Tasks currently running:[0m
+[1;31mE (720874) task_wdt: CPU 0: main[0m
+[1;31mE (720874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (720874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2AE:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (725874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (725874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (725874) task_wdt: Tasks currently running:[0m
+[1;31mE (725874) task_wdt: CPU 0: main[0m
+[1;31mE (725874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (725874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF61:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (730874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (730874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (730874) task_wdt: Tasks currently running:[0m
+[1;31mE (730874) task_wdt: CPU 0: main[0m
+[1;31mE (730874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (730874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC296:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (735874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (735874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (735874) task_wdt: Tasks currently running:[0m
+[1;31mE (735874) task_wdt: CPU 0: main[0m
+[1;31mE (735874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (735874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E59D:0x3FFBBA60 0x400DBF39:0x3FFBBA90 0x400DBF98:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (740874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (740874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (740874) task_wdt: Tasks currently running:[0m
+[1;31mE (740874) task_wdt: CPU 0: main[0m
+[1;31mE (740874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (740874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF8C:0x3FFBBAB0 0x400DC001:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (745874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (745874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (745874) task_wdt: Tasks currently running:[0m
+[1;31mE (745874) task_wdt: CPU 0: btController[0m
+[1;31mE (745874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (745874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4000BFED:0x3FFC80F0 0x4008FD76:0x3FFC8100 0x400837EB:0x3FFC8120 0x4008413D:0x3FFC8140 0x40114E7D:0x3FFC8160 0x400DC7B4:0x3FFC8180 0x4012614D:0x3FFC81A0 0x401266C0:0x3FFC81C0 0x40138062:0x3FFC81F0
+
+[1;31mE (750874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (750874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (750874) task_wdt: Tasks currently running:[0m
+[1;31mE (750874) task_wdt: CPU 0: main[0m
+[1;31mE (750874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (750874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (755874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (755874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (755874) task_wdt: Tasks currently running:[0m
+[1;31mE (755874) task_wdt: CPU 0: main[0m
+[1;31mE (755874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (755874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F0:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (760874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (760874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (760874) task_wdt: Tasks currently running:[0m
+[1;31mE (760874) task_wdt: CPU 0: btController[0m
+[1;31mE (760874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (760874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4012D7AE:0x3FFC8120 0x40019D11:0x3FFC8160 0x40055B4D:0x3FFC8180 0x401260DF:0x3FFC81A0 0x401266C0:0x3FFC81C0 0x40138062:0x3FFC81F0
+
+[1;31mE (765874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (765874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (765874) task_wdt: Tasks currently running:[0m
+[1;31mE (765874) task_wdt: CPU 0: main[0m
+[1;31mE (765874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (765874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E560:0x3FFBBA60 0x400DBF49:0x3FFBBA90 0x400DBF61:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (770874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (770874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (770874) task_wdt: Tasks currently running:[0m
+[1;31mE (770874) task_wdt: CPU 0: main[0m
+[1;31mE (770874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (770874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (775874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (775874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (775874) task_wdt: Tasks currently running:[0m
+[1;31mE (775874) task_wdt: CPU 0: main[0m
+[1;31mE (775874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (775874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (780874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (780874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (780874) task_wdt: Tasks currently running:[0m
+[1;31mE (780874) task_wdt: CPU 0: main[0m
+[1;31mE (780874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (780874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2ED:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (785874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (785874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (785874) task_wdt: Tasks currently running:[0m
+[1;31mE (785874) task_wdt: CPU 0: main[0m
+[1;31mE (785874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (785874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (790874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (790874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (790874) task_wdt: Tasks currently running:[0m
+[1;31mE (790874) task_wdt: CPU 0: main[0m
+[1;31mE (790874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (790874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x4011E53D:0x3FFBBA90 0x400DBF98:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (795874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (795874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (795874) task_wdt: Tasks currently running:[0m
+[1;31mE (795874) task_wdt: CPU 0: main[0m
+[1;31mE (795874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (795874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2FC:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (800874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (800874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (800874) task_wdt: Tasks currently running:[0m
+[1;31mE (800874) task_wdt: CPU 0: main[0m
+[1;31mE (800874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (800874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC2F2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (805874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (805874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (805874) task_wdt: Tasks currently running:[0m
+[1;31mE (805874) task_wdt: CPU 0: main[0m
+[1;31mE (805874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (805874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DBF92:0x3FFBBAB0 0x400DC00E:0x3FFBBAE0 0x400DC2E2:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+
+[1;31mE (810874) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (810874) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (810874) task_wdt: Tasks currently running:[0m
+[1;31mE (810874) task_wdt: CPU 0: main[0m
+[1;31mE (810874) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (810874) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4011F74A:0x3FFBF0E0 0x4011FB50:0x3FFBF100 0x40086CC1:0x3FFBF130 0x400DC29D:0x3FFBBB00 0x400DBDAE:0x3FFBBBD0 0x400D6260:0x3FFBBC40 0x40138062:0x3FFBBC70
+

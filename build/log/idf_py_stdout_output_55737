@@ -1,0 +1,22 @@
+Command: ninja all
+[1/12] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/display.c.obj
+[2/12] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+[3/12] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/max_driver.c.obj
+[4/12] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/animation.c.obj
+[5/12] Linking C static library esp-idf/main/libmain.a
+[6/12] Performing build step for 'bootloader'
+[1/1] cd /home/andy/proj/bare_metal/esp-idf/proj/clock/build/bootloader && /home/andy/.espressif/python_env/idf6.2_py3.14_env/bin/python /home/andy/proj/bare_metal/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/andy/proj/bare_metal/esp-idf/proj/clock/build/bootloader/bootloader.bin
+Bootloader binary size 0x64e0 bytes. 0xb20 bytes (10%) free.
+[7/12] No install step for 'bootloader'
+[8/12] Completed 'bootloader'
+[9/12] Generating esp-idf/esp_system/ld/sections.ld
+Skipping linker fragment parsing, fragment files unchanged
+[10/12] Linking CXX executable clock.elf; Checking ioctl definition overlaps
+[11/12] Generating binary image from built executable
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+Generated /home/andy/proj/bare_metal/esp-idf/proj/clock/build/clock.bin
+[12/12] cd /home/andy/proj/bare_metal/esp-idf/proj/clock/build && /home/andy/.espressif/python_env/idf6.2_py3.14_env/bin/python /home/andy/proj/bare_metal/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/andy/proj/bare_metal/esp-idf/proj/clock/build/partition_table/partition-table.bin /home/andy/proj/bare_metal/esp-idf/proj/clock/build/clock.bin
+clock.bin binary size 0x29e50 bytes. Smallest app partition is 0x100000 bytes. 0xd61b0 bytes (84%) free.

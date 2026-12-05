@@ -1,0 +1,180 @@
+Command: ninja all
+[1/12] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/animation.c.obj
+FAILED: [code=1] esp-idf/main/CMakeFiles/__idf_main.dir/animation.c.obj 
+esp-idf-configdep /home/andy/.espressif/tools/xtensa-esp-elf/esp-16.1.0_20260609/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc -DESP_PLATFORM -DIDF_VER=\"v6.1-dev-7651-gc712a0dde38-dirt\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -I/home/andy/proj/bare_metal/esp-idf/proj/clock/build/config -I/home/andy/proj/bare_metal/esp-idf/proj/clock/main/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_libc/platform_include -I/home/andy/proj/bare_metal/esp-idf/components/freertos/config/include -I/home/andy/proj/bare_metal/esp-idf/components/freertos/config/include/freertos -I/home/andy/proj/bare_metal/esp-idf/components/freertos/config/xtensa/include -I/home/andy/proj/bare_metal/esp-idf/components/freertos/FreeRTOS-Kernel/include -I/home/andy/proj/bare_metal/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/home/andy/proj/bare_metal/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -I/home/andy/proj/bare_metal/esp-idf/components/freertos/esp_additions/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/include/soc -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/ldo/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/debug_probe/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/etm/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/mspi/mspi_timing_tuning/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/mspi/mspi_timing_tuning/tuning_scheme_impl/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/mspi/mspi_intr/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/mspi/esp_mspi_align/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/mspi/mspi_mem_barrier/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/power_supply/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/modem/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/port/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/port/esp32/. -I/home/andy/proj/bare_metal/esp-idf/components/heap/include -I/home/andy/proj/bare_metal/esp-idf/components/heap/tlsf -I/home/andy/proj/bare_metal/esp-idf/components/log/include -I/home/andy/proj/bare_metal/esp-idf/components/soc/include -I/home/andy/proj/bare_metal/esp-idf/components/soc/esp32 -I/home/andy/proj/bare_metal/esp-idf/components/soc/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/soc/esp32/register -I/home/andy/proj/bare_metal/esp-idf/components/hal/platform_port/include -I/home/andy/proj/bare_metal/esp-idf/components/hal/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/hal/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_rom/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_rom/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_rom/esp32/include/esp32 -I/home/andy/proj/bare_metal/esp-idf/components/esp_rom/esp32 -I/home/andy/proj/bare_metal/esp-idf/components/esp_common/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_system/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_system/port/soc -I/home/andy/proj/bare_metal/esp-idf/components/esp_system/port/include/private -I/home/andy/proj/bare_metal/esp-idf/components/esp_stdio/include -I/home/andy/proj/bare_metal/esp-idf/components/xtensa/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/xtensa/include -I/home/andy/proj/bare_metal/esp-idf/components/xtensa/deprecated_include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_gpio/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_gpio/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_usb/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_pmu/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_pmu/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_regi2c/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_regi2c/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_uart/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_uart/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_debug_assist/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_debug_assist/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_ana_conv/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_ana_conv/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_dma/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_i2s/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_i2s/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/lwip/include -I/home/andy/proj/bare_metal/esp-idf/components/lwip/include/apps -I/home/andy/proj/bare_metal/esp-idf/components/lwip/lwip/src/include -I/home/andy/proj/bare_metal/esp-idf/components/lwip/port/include -I/home/andy/proj/bare_metal/esp-idf/components/lwip/port/freertos/include -I/home/andy/proj/bare_metal/esp-idf/components/lwip/port/esp32xx/include -I/home/andy/proj/bare_metal/esp-idf/components/lwip/port/esp32xx/include/arch -I/home/andy/proj/bare_metal/esp-idf/components/lwip/port/esp32xx/include/sys -I/home/andy/proj/bare_metal/esp-idf/components/esp_driver_gpio/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/osi/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/api/include/api -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/btc/profile/esp/blufi/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/btc/profile/esp/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/hci_log/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/ble_log/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/ble_log/deprecated/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/osal/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/tinycrypt/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/tinycrypt/port -I/home/andy/proj/bare_metal/esp-idf/components/bt/include/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/host/bluedroid/api/include/api -I/home/andy/proj/bare_metal/esp-idf/components/bt/ble_profiles/common/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_timer/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_wifi/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_wifi/include/local -I/home/andy/proj/bare_metal/esp-idf/components/esp_wifi/wifi_apps/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_wifi/wifi_apps/nan_app/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_wifi/remote/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_event/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_phy/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_phy/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_netif/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_driver_spi/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_pm/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_gpspi/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_gpspi/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_driver_dma/include -I/home/andy/proj/bare_metal/esp-idf/components/nvs_flash/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_partition/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_blockdev/include @"/home/andy/proj/bare_metal/esp-idf/proj/clock/build/toolchain/cflags" -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -Og -fno-shrink-wrap -Wunused-but-set-variable=1 -fmacro-prefix-map=/home/andy/proj/bare_metal/esp-idf/proj/clock=. -fmacro-prefix-map=/home/andy/proj/bare_metal/esp-idf=/IDF -fstrict-volatile-bitfields -fno-lto -fno-jump-tables -fno-tree-switch-conversion -std=gnu23 -Wno-old-style-declaration -fzero-init-padding-bits=all -fno-malloc-dce -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/animation.c.obj -MF esp-idf/main/CMakeFiles/__idf_main.dir/animation.c.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/animation.c.obj -c /home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c: In function 'ani_str_fetch':
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:7:13: error: invalid use of undefined type 'struct ani'
+    7 |         _ani->font_str = malloc(_ani->str_len * sizeof(uint8_t *));
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:7:37: error: invalid use of undefined type 'struct ani'
+    7 |         _ani->font_str = malloc(_ani->str_len * sizeof(uint8_t *));
+      |                                     ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:8:37: error: invalid use of undefined type 'struct ani'
+    8 |         for(uint8_t i =  0; i < _ani->str_len; i++)
+      |                                     ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:10:21: error: invalid use of undefined type 'struct ani'
+   10 |                 _ani->font_str[i] = malloc(8 * sizeof(uint8_t));
+      |                     ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:13:29: error: invalid use of undefined type 'struct ani'
+   13 |                         _ani->font_str[i][k] = standard_font_8[_ani->str[i] - 32][k];
+      |                             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:13:68: error: invalid use of undefined type 'struct ani'
+   13 |                         _ani->font_str[i][k] = standard_font_8[_ani->str[i] - 32][k];
+      |                                                                    ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c: In function 'ani_init':
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:20:13: error: invalid use of undefined type 'struct ani'
+   20 |         _ani->ani_type = 0;
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:21:13: error: invalid use of undefined type 'struct ani'
+   21 |         _ani->start_chip = 0;
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:22:13: error: invalid use of undefined type 'struct ani'
+   22 |         _ani->end_chip = 3;
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:23:13: error: invalid use of undefined type 'struct ani'
+   23 |         _ani->threshold = (_ani->end_chip - _ani->start_chip) + 1;
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:23:32: error: invalid use of undefined type 'struct ani'
+   23 |         _ani->threshold = (_ani->end_chip - _ani->start_chip) + 1;
+      |                                ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:23:49: error: invalid use of undefined type 'struct ani'
+   23 |         _ani->threshold = (_ani->end_chip - _ani->start_chip) + 1;
+      |                                                 ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:24:13: error: invalid use of undefined type 'struct ani'
+   24 |         _ani->speed = 1;
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:25:13: error: invalid use of undefined type 'struct ani'
+   25 |         _ani->duration = 0;
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:26:13: error: invalid use of undefined type 'struct ani'
+   26 |         _ani->font = 0;
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:27:13: error: invalid use of undefined type 'struct ani'
+   27 |         _ani->str_len = 5;
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:28:13: error: invalid use of undefined type 'struct ani'
+   28 |         _ani->str = malloc(_ani->str_len * sizeof(char));
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:28:32: error: invalid use of undefined type 'struct ani'
+   28 |         _ani->str = malloc(_ani->str_len * sizeof(char));
+      |                                ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:29:20: error: invalid use of undefined type 'struct ani'
+   29 |         memcpy(_ani->str,"Hello",_ani->str_len);
+      |                    ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:29:38: error: invalid use of undefined type 'struct ani'
+   29 |         memcpy(_ani->str,"Hello",_ani->str_len);
+      |                                      ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c: In function 'ani_str_set':
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:35:36: error: invalid use of undefined type 'struct ani'
+   35 |         for(uint8_t i = 0; i < _ani->str_len; i++)
+      |                                    ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:37:26: error: invalid use of undefined type 'struct ani'
+   37 |                 free(_ani->font_str[i]);
+      |                          ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:39:18: error: invalid use of undefined type 'struct ani'
+   39 |         free(_ani->font_str);
+      |                  ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:40:13: error: invalid use of undefined type 'struct ani'
+   40 |         _ani->font_str = NULL;
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:41:13: error: invalid use of undefined type 'struct ani'
+   41 |         _ani->str_len = strlen(str);
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:42:13: error: invalid use of undefined type 'struct ani'
+   42 |         _ani->str = realloc(_ani->str,_ani->str_len+1);
+      |             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:42:33: error: invalid use of undefined type 'struct ani'
+   42 |         _ani->str = realloc(_ani->str,_ani->str_len+1);
+      |                                 ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:42:43: error: invalid use of undefined type 'struct ani'
+   42 |         _ani->str = realloc(_ani->str,_ani->str_len+1);
+      |                                           ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:43:20: error: invalid use of undefined type 'struct ani'
+   43 |         memcpy(_ani->str, str,_ani->str_len);
+      |                    ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:43:35: error: invalid use of undefined type 'struct ani'
+   43 |         memcpy(_ani->str, str,_ani->str_len);
+      |                                   ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c: In function 'scroll_horizontal':
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:53:28: error: invalid use of undefined type 'struct ani'
+   53 |         uint8_t output[_ani->threshold][8];
+      |                            ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:54:27: error: invalid use of undefined type 'struct ani'
+   54 |         uint8_t input[_ani->str_len][8];
+      |                           ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:56:37: error: invalid use of undefined type 'struct ani'
+   56 |         for(uint64_t i = 0; i < _ani->str_len; i++)
+      |                                     ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:60:43: error: invalid use of undefined type 'struct ani'
+   60 |                         input[i][j] = _ani->font_str[i][j];
+      |                                           ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:64:36: error: invalid use of undefined type 'struct ani'
+   64 |         for(uint8_t i = 0; i < _ani->threshold; i++)
+      |                                    ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:74:38: error: invalid use of undefined type 'struct ani'
+   74 |                         i < 8 * (_ani->threshold + _ani->str_len);
+      |                                      ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:74:56: error: invalid use of undefined type 'struct ani'
+   74 |                         i < 8 * (_ani->threshold + _ani->str_len);
+      |                                                        ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:78:37: error: invalid use of undefined type 'struct ani'
+   78 |                 for(uint8_t j = _ani->start_chip;
+      |                                     ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:79:42: error: invalid use of undefined type 'struct ani'
+   79 |                                 j <= _ani->end_chip;
+      |                                          ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:86:45: error: invalid use of undefined type 'struct ani'
+   86 |                                 if(j == _ani->start_chip)
+      |                                             ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:100:91: error: invalid use of undefined type 'struct ani'
+  100 |                                                 input_index = (input_index + 1) % (8 *_ani->str_len);
+      |                                                                                           ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:104:73: error: invalid use of undefined type 'struct ani'
+  104 |                                         for(volatile int i = 0; i < _ani->speed * 100; i ++) {}
+      |                                                                         ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:117:73: error: invalid use of undefined type 'struct ani'
+  117 |                                         for(volatile int i = 0; i < _ani->speed * 100; i ++) {}
+      |                                                                         ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:122:65: error: invalid use of undefined type 'struct ani'
+  122 |                         output_index = (output_index + 1) % _ani->threshold;
+      |                                                                 ^~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:54:17: warning: unused variable 'input' [-Wunused-variable]
+   54 |         uint8_t input[_ani->str_len][8];
+      |                 ^~~~~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/animation.c:53:17: warning: unused variable 'output' [-Wunused-variable]
+   53 |         uint8_t output[_ani->threshold][8];
+      |                 ^~~~~~
+configdep.c:684: in main: exec_process exited with error code: 1
+[2/12] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/display.c.obj
+[3/12] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+FAILED: [code=1] esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj 
+esp-idf-configdep /home/andy/.espressif/tools/xtensa-esp-elf/esp-16.1.0_20260609/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc -DESP_PLATFORM -DIDF_VER=\"v6.1-dev-7651-gc712a0dde38-dirt\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -I/home/andy/proj/bare_metal/esp-idf/proj/clock/build/config -I/home/andy/proj/bare_metal/esp-idf/proj/clock/main/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_libc/platform_include -I/home/andy/proj/bare_metal/esp-idf/components/freertos/config/include -I/home/andy/proj/bare_metal/esp-idf/components/freertos/config/include/freertos -I/home/andy/proj/bare_metal/esp-idf/components/freertos/config/xtensa/include -I/home/andy/proj/bare_metal/esp-idf/components/freertos/FreeRTOS-Kernel/include -I/home/andy/proj/bare_metal/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/home/andy/proj/bare_metal/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -I/home/andy/proj/bare_metal/esp-idf/components/freertos/esp_additions/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/include/soc -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/ldo/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/debug_probe/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/etm/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/mspi/mspi_timing_tuning/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/mspi/mspi_timing_tuning/tuning_scheme_impl/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/mspi/mspi_intr/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/mspi/esp_mspi_align/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/mspi/mspi_mem_barrier/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/power_supply/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/modem/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/port/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hw_support/port/esp32/. -I/home/andy/proj/bare_metal/esp-idf/components/heap/include -I/home/andy/proj/bare_metal/esp-idf/components/heap/tlsf -I/home/andy/proj/bare_metal/esp-idf/components/log/include -I/home/andy/proj/bare_metal/esp-idf/components/soc/include -I/home/andy/proj/bare_metal/esp-idf/components/soc/esp32 -I/home/andy/proj/bare_metal/esp-idf/components/soc/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/soc/esp32/register -I/home/andy/proj/bare_metal/esp-idf/components/hal/platform_port/include -I/home/andy/proj/bare_metal/esp-idf/components/hal/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/hal/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_rom/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_rom/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_rom/esp32/include/esp32 -I/home/andy/proj/bare_metal/esp-idf/components/esp_rom/esp32 -I/home/andy/proj/bare_metal/esp-idf/components/esp_common/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_system/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_system/port/soc -I/home/andy/proj/bare_metal/esp-idf/components/esp_system/port/include/private -I/home/andy/proj/bare_metal/esp-idf/components/esp_stdio/include -I/home/andy/proj/bare_metal/esp-idf/components/xtensa/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/xtensa/include -I/home/andy/proj/bare_metal/esp-idf/components/xtensa/deprecated_include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_gpio/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_gpio/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_usb/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_pmu/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_pmu/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_regi2c/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_regi2c/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_uart/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_uart/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_debug_assist/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_debug_assist/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_ana_conv/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_ana_conv/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_dma/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_i2s/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_i2s/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/lwip/include -I/home/andy/proj/bare_metal/esp-idf/components/lwip/include/apps -I/home/andy/proj/bare_metal/esp-idf/components/lwip/lwip/src/include -I/home/andy/proj/bare_metal/esp-idf/components/lwip/port/include -I/home/andy/proj/bare_metal/esp-idf/components/lwip/port/freertos/include -I/home/andy/proj/bare_metal/esp-idf/components/lwip/port/esp32xx/include -I/home/andy/proj/bare_metal/esp-idf/components/lwip/port/esp32xx/include/arch -I/home/andy/proj/bare_metal/esp-idf/components/lwip/port/esp32xx/include/sys -I/home/andy/proj/bare_metal/esp-idf/components/esp_driver_gpio/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/osi/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/api/include/api -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/btc/profile/esp/blufi/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/btc/profile/esp/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/hci_log/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/ble_log/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/ble_log/deprecated/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/osal/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/tinycrypt/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/common/tinycrypt/port -I/home/andy/proj/bare_metal/esp-idf/components/bt/include/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/bt/host/bluedroid/api/include/api -I/home/andy/proj/bare_metal/esp-idf/components/bt/ble_profiles/common/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_timer/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_wifi/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_wifi/include/local -I/home/andy/proj/bare_metal/esp-idf/components/esp_wifi/wifi_apps/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_wifi/wifi_apps/nan_app/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_wifi/remote/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_event/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_phy/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_phy/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_netif/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_driver_spi/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_pm/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_gpspi/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_hal_gpspi/esp32/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_driver_dma/include -I/home/andy/proj/bare_metal/esp-idf/components/nvs_flash/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_partition/include -I/home/andy/proj/bare_metal/esp-idf/components/esp_blockdev/include @"/home/andy/proj/bare_metal/esp-idf/proj/clock/build/toolchain/cflags" -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -Og -fno-shrink-wrap -Wunused-but-set-variable=1 -fmacro-prefix-map=/home/andy/proj/bare_metal/esp-idf/proj/clock=. -fmacro-prefix-map=/home/andy/proj/bare_metal/esp-idf=/IDF -fstrict-volatile-bitfields -fno-lto -fno-jump-tables -fno-tree-switch-conversion -std=gnu23 -Wno-old-style-declaration -fzero-init-padding-bits=all -fno-malloc-dce -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj -MF esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj -c /home/andy/proj/bare_metal/esp-idf/proj/clock/main/main.c
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/main.c: In function 'app_main':
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/main.c:41:14: error: passing argument 1 of 'ani_init' from incompatible pointer type [-Wincompatible-pointer-types]
+   41 |     ani_init(&time_ani);
+      |              ^~~~~~~~~
+      |              |
+      |              ani *
+In file included from /home/andy/proj/bare_metal/esp-idf/proj/clock/main/include/main.h:4,
+                 from /home/andy/proj/bare_metal/esp-idf/proj/clock/main/main.c:1:
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/include/animation.h:57:28: note: expected 'struct ani *' but argument is of type 'ani *'
+   57 | void ani_init(struct ani * _ani);
+      |               ~~~~~~~~~~~~~^~~~
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/main.c:45:21: error: invalid use of undefined type 'struct ani'
+   45 |     cur_ani_seq.proc[0]  = time_ani;
+      |                     ^
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/main.c:45:26: error: invalid use of undefined type 'struct ani'
+   45 |     cur_ani_seq.proc[0]  = time_ani;
+      |                          ^
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/main.c:47:38: error: invalid use of undefined type 'struct ani'
+   47 |     ani_str_set(&_dis->_ani_seq->proc[0],"Hi Mary !");
+      |                                      ^
+/home/andy/proj/bare_metal/esp-idf/proj/clock/main/main.c:52:48: error: invalid use of undefined type 'struct ani'
+   52 |         scroll_horizontal(&_dis->_ani_seq->proc[0]);
+      |                                                ^
+configdep.c:684: in main: exec_process exited with error code: 1
+[4/12] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/bt_gatt.c.obj
+[5/12] Performing build step for 'bootloader'
+[1/1] cd /home/andy/proj/bare_metal/esp-idf/proj/clock/build/bootloader && /home/andy/.espressif/python_env/idf6.2_py3.14_env/bin/python /home/andy/proj/bare_metal/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/andy/proj/bare_metal/esp-idf/proj/clock/build/bootloader/bootloader.bin
+Bootloader binary size 0x64e0 bytes. 0xb20 bytes (10%) free.
+ninja: build stopped: subcommand failed.

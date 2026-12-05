@@ -1,0 +1,2 @@
+source /home/andy/proj/bare_metal/esp-idf/proj/clock/build/gdbinit/symbols
+source /home/andy/proj/bare_metal/esp-idf/proj/clock/build/gdbinit/connect

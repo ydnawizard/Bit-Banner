@@ -1,0 +1,53 @@
+Command: ninja flash
+[1/5] cd /home/andy/proj/bare_metal/esp-idf/proj/clock/build && /home/andy/.espressif/python_env/idf6.2_py3.14_env/bin/python /home/andy/proj/bare_metal/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/andy/proj/bare_metal/esp-idf/proj/clock/build/partition_table/partition-table.bin /home/andy/proj/bare_metal/esp-idf/proj/clock/build/clock.bin
+clock.bin binary size 0xa5cb0 bytes. Smallest app partition is 0x100000 bytes. 0x5a350 bytes (35%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cd /home/andy/proj/bare_metal/esp-idf/proj/clock/build/bootloader && /home/andy/.espressif/python_env/idf6.2_py3.14_env/bin/python /home/andy/proj/bare_metal/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/andy/proj/bare_metal/esp-idf/proj/clock/build/bootloader/bootloader.bin
+Bootloader binary size 0x64e0 bytes. 0xb20 bytes (10%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] Running utility command for flash
+esptool --chip esp32 -p /dev/ttyUSB0 -b 460800 --before=default-reset --after=hard-reset write-flash --flash-mode dio --flash-freq 40m --flash-size 2MB 0x1000 bootloader/bootloader.bin 0x8000 partition_table/partition-table.bin 0x10000 clock.bin --diff-with bootloader/bootloader_flashed.bin partition_table/partition-table_flashed.bin clock_flashed.bin
+esptool v5.4.0
+Serial port /dev/ttyUSB0:
+Connecting....
+[1A[2K[1A[2KConnected to ESP32 on /dev/ttyUSB0:
+Chip type:          ESP32-D0WD-V3 (revision v3.1)
+Features:           Wi-Fi, BT, Dual Core + LP Core, 240MHz, Vref calibration in eFuse, Coding Scheme None
+Crystal frequency:  40MHz
+MAC:                8c:94:df:b4:d9:30
+
+Uploading stub flasher...
+Running stub flasher...
+[1A[2K[1A[2KStub flasher running.
+Changing baud rate to 460800...
+Changed.
+
+Configuring flash size...
+
+Writing 'bootloader/bootloader.bin' at 0x00001000...
+SHA digest in image updated.
+SHA digest in image updated.
+No changed sectors found, verifying if data is in flash...
+[1A[2K'bootloader/bootloader.bin' at 0x00001000 verified.
+
+Writing 'partition_table/partition-table.bin' at 0x00008000...
+No changed sectors found, verifying if data is in flash...
+[1A[2K'partition_table/partition-table.bin' at 0x00008000 verified.
+
+Writing 'clock.bin' at 0x00010000...
+Changed data sectors found, fast reflashing...
+Reflashing 1 changed sector at 0x00010000...
+Flash will be erased from 0x00010000 to 0x00010fff...
+Compressed 4096 bytes to 1949...
+[2KWriting at 0x00011000 [38;2;114;156;31m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m 100.0% 1.90kB/1.90kB [0s] 
+[1A[2K[1A[2KWrote 4096 bytes (1949 compressed) at 0x00010000 in 0.0 seconds (688.4 kbit/s).
+Reflashing 161 changed sectors at 0x00015000...
+Flash will be erased from 0x00015000 to 0x000b5fff...
+Compressed 659456 bytes to 401788...
+[2KWriting at 0x0002337c [38;2;249;38;114m━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m   4.1% 16.00kB/392.37kB [0s] [2KWriting at 0x0002ed46 [38;2;249;38;114m━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m   8.2% 32.00kB/392.37kB [0s] [2KWriting at 0x00034f27 [38;2;249;38;114m━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m  12.2% 48.00kB/392.37kB [1s] [2KWriting at 0x0003a81d [38;2;249;38;114m━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━[0m  16.3% 64.00kB/392.37kB [1s] [2KWriting at 0x00040715 [38;2;249;38;114m━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━[0m  20.4% 80.00kB/392.37kB [1s] [2KWriting at 0x00046195 [38;2;249;38;114m━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━[0m  24.5% 96.00kB/392.37kB [2s] [2KWriting at 0x0004b9c3 [38;2;249;38;114m━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━[0m  28.5% 112.00kB/392.37kB [2s] [2KWriting at 0x000512ee [38;2;249;38;114m━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━[0m  32.6% 128.00kB/392.37kB [3s] [2KWriting at 0x000576a5 [38;2;249;38;114m━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━[0m  36.7% 144.00kB/392.37kB [3s] [2KWriting at 0x0005dc5e [38;2;249;38;114m━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━[0m  40.8% 160.00kB/392.37kB [3s] [2KWriting at 0x00063a12 [38;2;249;38;114m━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━[0m  44.9% 176.00kB/392.37kB [4s] [2KWriting at 0x00069c97 [38;2;249;38;114m━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━[0m  48.9% 192.00kB/392.37kB [4s] [2KWriting at 0x0006fd5e [38;2;249;38;114m━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━[0m  53.0% 208.00kB/392.37kB [5s] [2KWriting at 0x000759e5 [38;2;249;38;114m━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━[0m  57.1% 224.00kB/392.37kB [5s] [2KWriting at 0x0007b4f9 [38;2;249;38;114m━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━[0m  61.2% 240.00kB/392.37kB [5s] [2KWriting at 0x000811d5 [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━[0m  65.2% 256.00kB/392.37kB [6s] [2KWriting at 0x00087338 [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━[0m  69.3% 272.00kB/392.37kB [6s] [2KWriting at 0x0008ccda [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━[0m  73.4% 288.00kB/392.37kB [7s] [2KWriting at 0x0009272f [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━[0m  77.5% 304.00kB/392.37kB [7s] [2KWriting at 0x00098413 [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━[0m  81.6% 320.00kB/392.37kB [7s] [2KWriting at 0x000a17b1 [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━[0m  85.6% 336.00kB/392.37kB [8s] [2KWriting at 0x000a710e [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━[0m  89.7% 352.00kB/392.37kB [8s] [2KWriting at 0x000ac71b [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━[0m  93.8% 368.00kB/392.37kB [8s] [2KWriting at 0x000b2899 [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m  97.9% 384.00kB/392.37kB [9s] [2KWriting at 0x000b6000 [38;2;114;156;31m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m 100.0% 392.37kB/392.37kB [9s] 
+[1A[2K[1A[2KWrote 659456 bytes (401788 compressed) at 0x00015000 in 9.6 seconds (547.6 kbit/s).
+Verifying written data...
+[1A[2KHash of data verified.
+
+Hard resetting via RTS pin...

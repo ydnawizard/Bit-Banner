@@ -1,0 +1,8 @@
+Command: ninja all
+[1/4] cd /home/andy/proj/bare_metal/esp-idf/proj/clock/build && /home/andy/.espressif/python_env/idf6.2_py3.14_env/bin/python /home/andy/proj/bare_metal/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/andy/proj/bare_metal/esp-idf/proj/clock/build/partition_table/partition-table.bin /home/andy/proj/bare_metal/esp-idf/proj/clock/build/clock.bin
+clock.bin binary size 0x7e0f0 bytes. Smallest app partition is 0x100000 bytes. 0x81f10 bytes (51%) free.
+[2/4] Performing build step for 'bootloader'
+[1/1] cd /home/andy/proj/bare_metal/esp-idf/proj/clock/build/bootloader && /home/andy/.espressif/python_env/idf6.2_py3.14_env/bin/python /home/andy/proj/bare_metal/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/andy/proj/bare_metal/esp-idf/proj/clock/build/bootloader/bootloader.bin
+Bootloader binary size 0x64e0 bytes. 0xb20 bytes (10%) free.
+[3/4] No install step for 'bootloader'
+[4/4] Completed 'bootloader'
