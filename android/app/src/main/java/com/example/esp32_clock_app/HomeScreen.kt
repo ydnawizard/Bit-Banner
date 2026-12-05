@@ -17,7 +17,7 @@ import androidx.compose.ui.unit.dp
 
 @Composable
 //Home Screen Menu
-fun HomeScreenMenu() {
+fun HomeScreen(onNavigate: (Screen) -> Unit = {}) {
     val configuration = LocalConfiguration.current
     val screenWidth = configuration.screenWidthDp.dp
     val screenHeight = configuration.screenHeightDp.dp
@@ -32,7 +32,7 @@ fun HomeScreenMenu() {
     ) {
         Text("Bit Banner", fontSize = 30.sp)
         FleetButton()
-        DisplayBUtton()
+        DisplayButton(onNavigate)
     }
 }
 
@@ -46,8 +46,8 @@ fun FleetButton(onClick: () -> Unit = {}) {
 
 @Composable
 //Display Button
-fun DisplayBUtton(onClick: () -> Unit = {}) {
-    Button(onClick = {onClick()}) {
+fun DisplayButton(onNavigate: (Screen) -> Unit) {
+    Button(onClick = { onNavigate(Screen.Display) } ) {
         Text("Display")
     }
 }
@@ -55,5 +55,5 @@ fun DisplayBUtton(onClick: () -> Unit = {}) {
 @Preview
 @Composable
 fun PreviewHomeScreen() {
-    HomeScreenMenu()
+    HomeScreen()
 }
